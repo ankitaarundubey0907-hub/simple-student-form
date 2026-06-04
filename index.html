@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Builder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Resume Builder</h1>
+        <div class="builder">
+            <!-- Form Section -->
+            <div class="form-section">
+                <h2>Enter Your Details</h2>
+                <label>Name:</label>
+                <input type="text" id="name-input" placeholder="Your Name">
+                <label>Email:</label>
+                <input type="email" id="email-input" placeholder="Email">
+                <label>Phone:</label>
+                <input type="text" id="phone-input" placeholder="Phone Number">
+
+                <label>Education:</label>
+                <textarea id="education-input" placeholder="Education Details"></textarea>
+
+                <label>Skills:</label>
+                <textarea id="skills-input" placeholder="Skills (comma separated)"></textarea>
+
+                <label>Experience:</label>
+                <textarea id="experience-input" placeholder="Experience Details"></textarea>
+
+                <label>Choose Template:</label>
+                <select id="template-select">
+                    <option value="template1">Template 1</option>
+                    <option value="template2">Template 2</option>
+                </select>
+
+                <button id="download-btn">Download PDF</button>
+            </div>
+
+            <!-- Resume Preview -->
+            <div class="preview-section" id="resume-preview">
+                <div id="template1" class="template">
+                    <h1 id="name-preview">Your Name</h1>
+                    <p id="email-preview">Email</p>
+                    <p id="phone-preview">Phone</p>
+                    <h3>Education</h3>
+                    <p id="education-preview">Your education details</p>
+                    <h3>Skills</h3>
+                    <p id="skills-preview">Your skills</p>
+                    <h3>Experience</h3>
+                    <p id="experience-preview">Your experience</p>
+                </div>
+                <div id="template2" class="template" style="display:none;">
+                    <h2 id="name-preview2">Your Name</h2>
+                    <p id="email-preview2">Email | Phone</p>
+                    <hr>
+                    <h3>Education</h3>
+                    <p id="education-preview2"></p>
+                    <h3>Skills</h3>
+                    <p id="skills-preview2"></p>
+                    <h3>Experience</h3>
+                    <p id="experience-preview2"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</body>
+
+</html>
